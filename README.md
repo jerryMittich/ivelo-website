@@ -19,3 +19,11 @@ verlinkt unten auf `/tresorio/` und `/it/tresorio/`. Erzeugt mit `tools/tresorio
 Servern und Release):
 
     python3 tools/tresorio-doku/build.py --app ../tresorio-app
+
+## Timaro-Dokumentation (PDF)
+
+`timaro/dokumentation/` enthält die Dokumentation von Timaro auf Deutsch und Italienisch, verlinkt unten auf
+`/timaro/` und `/it/timaro/`. Erzeugt mit `tools/timaro-doku/build.py` (Inhalt nach dem Repository
+time-clock; bei einer neuen Version `VERSION`, `STAND` und die betroffenen Abschnitte anpassen):
+
+    python3 tools/timaro-doku/build.py
