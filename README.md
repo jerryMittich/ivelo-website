@@ -10,3 +10,12 @@ Nach jeder Änderung an `assets/style.css` oder `assets/site.js` die Versionsnum
 `V=$(cat assets/style.css assets/site.js | sha1sum | cut -c1-8); grep -rl 'assets/s' --include=*.html . | xargs sed -i -E "s#(/assets/(style\.css|site\.js))(\?v=[0-9a-f]+)?\"#\1?v=$V\"#g"`
 
 Logo und Markenzeichen in allen Formaten: `brand/` (siehe `brand/README.md`).
+
+## Tresorio-Dokumentation (PDF)
+
+`tresorio/dokumentation/` enthält die Nutzer-Dokumentation von Tresorio auf Deutsch und Italienisch,
+verlinkt unten auf `/tresorio/` und `/it/tresorio/`. Erzeugt mit `tools/tresorio-doku/build.py`
+(Grundlage: `docs/build_documentation.py` in tresorio-app, ohne die internen Kapitel zu Technik,
+Servern und Release):
+
+    python3 tools/tresorio-doku/build.py --app ../tresorio-app
